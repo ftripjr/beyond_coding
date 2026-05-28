@@ -14,19 +14,41 @@ Fundamentals of Programming!
 
 <!-- TODO: Data Structures and Algorithms -->
 Technical Topics for Technical Interviews
-<!-- - [Algorithms & Big O Notation]()
+Tier 1
+<!-- 
+- [Algorithms & Big O Notation]()
 - [Static Arrays, Dynamic Arrays and Strings]()
 - [String Manipulation]()
 - [Two Pointers]()
 - [Grids & Matrices]()
-- [Sets & Maps]() -->
-<!-- - [Stacks & Queues]() -->
-- [Linked Lists](linked_lists\linkedlists.md)
-<!-- - [Binary Search]()
+- [Sets & Maps]() 
+- [Stacks & Queues](stack_and_queues\stacks-and-queues.md)
+- [Linked Lists](linked_lists\linkedlists.md) 
+- [Binary Search]()
 - [Sorting]()
 - [Recursion]()
 - [Trees]()
-- [Graphs]() -->
+- [Graphs]() 
+-->
+
+<!-- Tier 2 
+- [Heaps]()
+- [Sliding Windows]()
+- [Prefix Sums]()
+- [Backtracking]()
+- [Dynamic Programming]()
+- [Greedy Algorithms]()
+- [Topological Sort]()
+ -->
+
+ <!-- Tier 3
+- [Data Structure Design]()
+- [Monotonic Stacks & Queues]()
+- [Dynamic Programming (Advanced)]()
+- [Set & Map Implementations]()
+- [Math]()
+- [Graphs (Advanced)]()
+ -->
 <!-- TODO: Data Structures and Algorithms Problems -->
 
 <!-- TODO: System Design -->
