@@ -2,15 +2,14 @@
 
 Studying for Technical interviews with multiple resources. The sources will be referenced as the guides are completed.
 
-## Pick a Language!
-- Python
-- TypeScript
-- C++
-
-<!-- TODO: Programming Language Fundamentals - Python, JavaScript, and C++ -->
-## Fundamentals of Programming!
+## Pick a Language!, Learn the Fundamentals of Programming!
 - [Python Certification - freeCodeCamp](https://www.freecodecamp.org/learn/python-v9)
 - [JavaScript Certification - freeCodeCamp](https://www.freecodecamp.org/learn/javascript-v9/)
+- [Free Foundational C# with Microsoft Certification](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft)
+- [C++](https://www.codecademy.com/learn/learn-c-plus-plus)
+
+<!-- TODO: Programming Language Fundamentals - Python, JavaScript, C#, and C++ -->
+
 
 <!-- TODO: Programming Paradigms - Imperative Programming -->
 
@@ -44,7 +43,7 @@ Tier 1:
 - [Topological Sort]()
  -->
 
- <!-- Tier 3
+<!-- Tier 3
 - [Data Structure Design]()
 - [Monotonic Stacks & Queues]()
 - [Dynamic Programming (Advanced)]()
