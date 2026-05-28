@@ -20,8 +20,8 @@ Technical Topics for Technical Interviews
 - [Two Pointers]()
 - [Grids & Matrices]()
 - [Sets & Maps]() -->
-<!-- - [Stacks & Queues]() -->
-- [Linked Lists](linked_lists\linkedlists.md)
+- [Stacks & Queues](stack_and_queues\stacks-and-queues.md)
+<!-- - [Linked Lists](linked_lists\linkedlists.md) -->
 <!-- - [Binary Search]()
 - [Sorting]()
 - [Recursion]()
